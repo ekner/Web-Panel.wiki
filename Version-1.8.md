@@ -1,0 +1,1 @@
+Web Panel has been updated to 1.8.
